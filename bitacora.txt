@@ -1,3 +1,5 @@
 Mi primer archivo utilizando Git con el proyecto Marvel
 Hoy aprendí a crear mi primer repositorio Git con el proyecto Marvel
 Hoy aprendí que Git puede registrar todas las modificaciones realizadas sobre un archivo con el proyecto Marvel
+Esta será una nueva versión registrada mediante Git Marvel
+
